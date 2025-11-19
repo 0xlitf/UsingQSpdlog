@@ -1,3 +1,6 @@
 [submodule "qspdlog"]
 	path = qspdlog
 	url = https://github.com/arsdever/qspdlog.git
+[submodule "spdlog"]
+	path = spdlog
+	url = https://github.com/gabime/spdlog.git
