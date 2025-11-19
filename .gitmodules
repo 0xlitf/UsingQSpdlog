@@ -1,0 +1,3 @@
+[submodule "qspdlog"]
+	path = qspdlog
+	url = https://github.com/arsdever/qspdlog.git
